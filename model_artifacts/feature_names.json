@@ -1,0 +1,11 @@
+[
+    "SHOT_DIST",
+    "CLOSE_DEF_DIST",
+    "SHOT_CLOCK",
+    "DRIBBLES",
+    "TOUCH_TIME",
+    "shot_difficulty",
+    "open_shot_index",
+    "defensive_pressure",
+    "fatigue_index"
+]

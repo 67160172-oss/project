@@ -1,0 +1,23 @@
+{
+  "project_name": "Basketball Expected Field Goals (xFG) Prediction",
+  "model_type": "GradientBoostingClassifier",
+  "accuracy": 0.6053,
+  "n_features": 9,
+  "feature_names": [
+    "SHOT_DIST",
+    "CLOSE_DEF_DIST",
+    "SHOT_CLOCK",
+    "DRIBBLES",
+    "TOUCH_TIME",
+    "shot_difficulty",
+    "open_shot_index",
+    "defensive_pressure",
+    "fatigue_index"
+  ],
+  "target_names": [
+    "ยิงพลาด (Missed: 0)",
+    "ยิงลง (Made: 1)"
+  ],
+  "training_samples": 36475,
+  "test_samples": 9119
+}
